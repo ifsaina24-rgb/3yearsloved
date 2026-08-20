@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Our 3rd Failed Anniversary ❤️‍🩹</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap');
+:root{
+  --red:#8f1028; --red2:#b51f3d; --red3:#d83d58; --pink:#ff91a5;
+  --soft:#ffd2da; --cream:#ffe8ec; --ink:#fff4f6; --dark:#5d0b1d;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--red);color:var(--ink);
+  font-family:Quicksand,sans-serif;overflow-x:hidden;
+}
+button,input{font:inherit}
+section{min-height:100svh;position:relative;padding:70px 20px 90px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.bg-hearts{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.bg-hearts span{position:absolute;font-size:20px;opacity:.35;animation:float 5s ease-in-out infinite}
+.bg-hearts span:nth-child(1){left:8%;top:15%}.bg-hearts span:nth-child(2){right:10%;top:23%;animation-delay:1s}
+.bg-hearts span:nth-child(3){left:16%;bottom:20%;animation-delay:2s}.bg-hearts span:nth-child(4){right:18%;bottom:14%;animation-delay:.5s}
+.bg-hearts span:nth-child(5){left:50%;top:8%;animation-delay:1.5s}.bg-hearts span:nth-child(6){right:45%;bottom:28%;animation-delay:2.5s}
+@keyframes float{50%{transform:translateY(-16px) rotate(8deg);opacity:.7}}
+.wrap{width:min(760px,100%);position:relative;z-index:2;text-align:center}
+.kawaii{font-family:"Baloo 2",sans-serif}
+.tiny{font-size:.86rem;opacity:.82}
+h1,h2,h3{font-family:"Baloo 2",sans-serif;margin:0 0 12px;line-height:1.05}
+h1{font-size:clamp(42px,11vw,78px)}
+h2{font-size:clamp(35px,9vw,58px)}
+p{line-height:1.75;margin:8px 0}
+.card{
+  background:linear-gradient(145deg,rgba(190,25,58,.92),rgba(118,8,31,.96));
+  border:1px solid rgba(255,188,200,.25);
+  box-shadow:0 20px 55px rgba(45,0,10,.28), inset 0 1px 0 rgba(255,255,255,.08);
+  border-radius:34px;padding:28px;
+}
+.btn{
+  border:0;border-radius:999px;padding:13px 22px;background:var(--pink);color:#65081d;
+  font-weight:800;box-shadow:0 8px 20px rgba(0,0,0,.18);cursor:pointer;transition:.2s;
+}
+.btn:active{transform:scale(.95)}
+/* cute bears made with CSS, original kawaii-inspired characters */
+.bears{display:flex;justify-content:center;gap:30px;align-items:end;margin:0 auto 14px}
+.bear{width:120px;height:130px;border-radius:48% 48% 42% 42%;position:relative;filter:drop-shadow(0 10px 10px rgba(0,0,0,.16));animation:bounce 3s ease-in-out infinite}
+.bear:before,.bear:after{content:"";position:absolute;width:40px;height:40px;border-radius:50%;top:-15px;background:inherit;border:6px solid var(--dark)}
+.bear:before{left:5px}.bear:after{right:5px}
+.bear.brown{background:#c77b64}.bear.pink{background:#f6a2ad;animation-delay:.35s}
+.face{position:absolute;inset:35px 20px 25px;text-align:center}
+.eye{display:inline-block;width:10px;height:13px;background:#4c0919;border-radius:50%;margin:0 12px}
+.mouth{font-size:24px;color:#5d0b1d;display:block;margin-top:2px}
+.cheek{position:absolute;width:20px;height:12px;border-radius:50%;background:#ff8295;top:40px}
+.cheek.l{left:0}.cheek.r{right:0}
+.heart{position:absolute;left:50%;top:5px;transform:translateX(-50%);font-size:34px;animation:pulse 1.2s infinite}
+@keyframes bounce{50%{transform:translateY(-9px) rotate(-2deg)}}
+@keyframes pulse{50%{transform:translateX(-50%) scale(1.18)}}
+/* PIN */
+#pin{background:radial-gradient(circle at 50% 25%,#bd2d4a 0,#8f1028 50%,#69091e 100%)}
+.pinbox{max-width:430px;margin:auto}
+.dots{display:flex;justify-content:center;gap:12px;margin:18px 0}
+.dot{width:13px;height:13px;border-radius:50%;background:#ffd5dc;opacity:.3}.dot.on{opacity:1;background:#ff9bad}
+.pinpad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:300px;margin:18px auto}
+.key{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:white;border-radius:20px;padding:15px;font-size:21px;cursor:pointer}
+.key:active{transform:scale(.94);background:rgba(255,255,255,.18)}
+.err{height:25px;color:#ffc0ca;font-size:.9rem}
+/* gift */
+.gift{width:230px;height:175px;margin:28px auto 25px;position:relative;cursor:pointer;animation:giftfloat 2.6s ease-in-out infinite}
+.gift .box{position:absolute;left:15px;right:15px;bottom:0;height:125px;border-radius:20px;background:linear-gradient(#e84a65,#aa1735);box-shadow:0 20px 35px rgba(0,0,0,.22)}
+.gift .lid{position:absolute;left:5px;right:5px;top:25px;height:48px;border-radius:16px;background:#f15d76;z-index:3}
+.gift .ribbon-v{position:absolute;left:96px;top:20px;width:38px;height:150px;background:#ffd0d8;z-index:4}
+.gift .ribbon-h{position:absolute;left:0;right:0;top:76px;height:27px;background:#ffd0d8;z-index:4}
+.gift .bow{position:absolute;top:0;left:50%;transform:translateX(-50%);font-size:65px;z-index:6}
+.gift.open .lid{animation:lidopen .8s forwards}
+.gift.open .bow{animation:bowpop .8s forwards}
+@keyframes giftfloat{50%{transform:translateY(-8px) rotate(1deg)}}
+@keyframes lidopen{to{transform:translateY(-70px) rotate(-8deg);opacity:0}}
+@keyframes bowpop{to{transform:translate(-50%,-75px) scale(1.15);opacity:0}}
+.reveal{display:none;animation:appear .8s forwards}.reveal.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+/* bouquet */
+.flowers{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;max-width:560px;margin:24px auto}
+.flower{font-size:43px;background:transparent;border:0;cursor:pointer;transition:.2s;filter:drop-shadow(0 4px 5px rgba(0,0,0,.12))}
+.flower:hover,.flower:active{transform:scale(1.25) rotate(8deg)}
+.bloom{min-height:48px;color:#ffe8ec;font-weight:700}
+/* letter */
+.letter{font-size:15px;text-align:left;background:#a81635;border-radius:30px;padding:28px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 18px 45px rgba(0,0,0,.18)}
+.letter p{margin-bottom:18px}
+/* polaroid */
+.polaroid{background:#ffd6dd;color:#69091e;padding:13px 13px 20px;max-width:400px;margin:28px auto;transform:rotate(-2deg);box-shadow:0 18px 35px rgba(0,0,0,.24);cursor:pointer}
+.polaroid img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}
+.caption{font-family:"Baloo 2";font-size:22px;margin-top:8px}
+.modal{display:none;position:fixed;inset:0;background:rgba(35,0,10,.88);z-index:50;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}.modal img{max-width:95vw;max-height:85vh;border-radius:18px;box-shadow:0 20px 70px #000}
+.close{position:absolute;right:20px;top:20px;font-size:34px;color:#fff;cursor:pointer}
+/* timeline */
+.timeline{display:grid;gap:15px;text-align:left}.memory{display:flex;gap:15px;align-items:flex-start;background:#a81635;border-radius:24px;padding:18px}.ico{font-size:30px}
+/* spotify */
+.spotify-card{margin:15px 0;border-radius:24px;overflow:hidden;background:#7c0b25;padding:10px}
+.spotify-card iframe{width:100%;height:152px;border:0;border-radius:16px}
+.spotify-note{font-size:.8rem;opacity:.78;margin-top:8px}
+/* jar */
+.jarwrap{cursor:pointer;display:inline-block;margin:20px auto}.jar{width:170px;height:225px;border:6px solid #ffd1d9;border-radius:32px 32px 45px 45px;background:rgba(255,170,185,.12);position:relative;overflow:hidden;box-shadow:0 15px 30px rgba(0,0,0,.2);animation:none}
+.jar.shake{animation:shake .65s}.jar .lid{position:absolute;left:18px;right:18px;top:-2px;height:28px;border-radius:12px;background:#ffb1bf;border:4px solid #ffdbe1}
+.notes{position:absolute;left:18px;right:18px;bottom:14px;display:flex;flex-wrap:wrap;gap:7px;justify-content:center}.note{font-size:25px;transform:rotate(var(--r))}
+@keyframes shake{25%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}75%{transform:rotate(-4deg)}}
+.note-pop{display:none;margin:18px auto 0;max-width:440px;background:#ffdbe1;color:#6b0b21;border-radius:20px;padding:20px;animation:paper .55s}
+.note-pop.show{display:block}@keyframes paper{from{transform:scale(.7) rotate(-5deg);opacity:0}to{transform:scale(1);opacity:1}}
+/* footer */
+.last{background:radial-gradient(circle at 50% 35%,#c62b4b,#8f1028 58%,#68091d);text-align:center}
+.scrollhint{margin-top:35px;opacity:.7;animation:bob 1.4s infinite}@keyframes bob{50%{transform:translateY(7px)}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#ffd6dd;color:#6d0b20;padding:12px 18px;border-radius:999px;display:none;z-index:60;font-weight:700}.toast.show{display:block}
+@media(max-width:500px){section{padding:60px 15px 80px}.card{padding:22px}.bear{width:105px;height:115px}.gift{transform:scale(.88);margin-left:auto;margin-right:auto}.letter{font-size:14px}.spotify-card iframe{height:152px}}
+</style>
+</head>
+<body>
+
+<section id="pin">
+<div class="bg-hearts"><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span></div>
+<div class="wrap pinbox">
+  <div class="bears"><div class="bear brown"><div class="face"><i class="cheek l"></i><i class="cheek r"></i><span class="eye"></span><span class="eye"></span><span class="mouth">⌣</span></div></div><div class="bear pink"><div class="face"><i class="cheek l"></i><i class="cheek r"></i><span class="eye"></span><span class="eye"></span><span class="mouth">⌣</span></div><div class="heart">♥</div></div></div>
+  <div class="tiny">for you ♡</div>
+  <h2>Enter PIN</h2>
+  <div class="dots" id="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+  <div class="pinpad" id="pinpad">
+    <button class="key">1</button><button class="key">2</button><button class="key">3</button>
+    <button class="key">4</button><button class="key">5</button><button class="key">6</button>
+    <button class="key">7</button><button class="key">8</button><button class="key">9</button>
+    <button class="key">⌫</button><button class="key">0</button><button class="key">♥</button>
+  </div>
+  <div class="err" id="err"></div>
+  <div class="tiny">open our memory ♡</div>
+</div>
+</section>
+
+<section id="home">
+<div class="bg-hearts"><span>♥</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span></div>
+<div class="wrap">
+  <div class="bears"><div class="bear brown"><div class="face"><i class="cheek l"></i><i class="cheek r"></i><span class="eye"></span><span class="eye"></span><span class="mouth">⌣</span></div></div><div class="bear pink"><div class="face"><i class="cheek l"></i><i class="cheek r"></i><span class="eye"></span><span class="eye"></span><span class="mouth">⌣</span></div><div class="heart">♥</div></div></div>
+  <div class="tiny">a little gift for you ♡</div>
+  <div class="gift" id="gift" aria-label="tap the gift">
+    <div class="bow">🎀</div><div class="lid"></div><div class="box"></div><div class="ribbon-v"></div><div class="ribbon-h"></div>
+  </div>
+  <button class="btn" id="giftBtn">tap the gift 🎁</button>
+  <div class="reveal" id="giftReveal">
+    <h1>Happy 3rd Failed Anniversary</h1>
+    <p>today is our special day, but relationship is over</p>
+    <p>i hope you always happy without me there ❤️‍🩹</p>
+    <div class="scrollhint">scroll down ♡<br>⌄</div>
+  </div>
+</div>
+</section>
+
+<section id="bouquet">
+<div class="bg-hearts"><span>🌷</span><span>🌸</span><span>🌹</span><span>🌷</span><span>🌺</span><span>🌸</span></div>
+<div class="wrap">
+  <div class="bears"><div class="bear pink"><div class="face"><i class="cheek l"></i><i class="cheek r"></i><span class="eye"></span><span class="eye"></span><span class="mouth">⌣</span></div></div><div class="bear brown"><div class="face"><i class="cheek l"></i><i class="cheek r"></i><span class="eye"></span><span class="eye"></span><span class="mouth">⌣</span></div></div></div>
+  <h2>🌷 a little bouquet for you 🌷</h2>
+  <p>tap the flowers one by one ♡</p>
+  <div class="flowers" id="flowers"></div>
+  <div class="bloom" id="bloom">kamu orang yang paling ingin ku ajak terus bersama :)</div>
+  <div class="card" style="margin-top:24px">🌹🌷🌸🌺🌼🌻🌷🌹<br><small>every flower is a tiny “thank you”</small></div>
+</div>
+</section>
+
+<section id="letter">
+<div class="wrap">
+  <div class="tiny">💌 a page from my heart</div>
+  <h2>A Letter For you</h2>
+  <div class="letter">
+    <p>On this special day, we should have been celebrating together with joy and love, but sadly, we are no longer together; I am so sad not having you here.</p>
+    <p>I always hope you find happiness, even without me in Bali.</p>
+    <p>I truly miss you.. our laughter, the unique things we did together, your sweet texts, and your good morning and good night messages; I miss it all so much.</p>
+    <p>From here, I can only pray that your journey toward the future in Bali goes smoothly.</p>
+    <p>sejujurnya, i cant see u with someone else and i’m still waiting for u..</p>
+    <p>i love u sm &amp; mysm my sweet heart ☹️❤️‍🩹</p>
+    <p style="text-align:right">-Indah Fahra Saina</p>
+  </div>
+</div>
+</section>
+
+<section id="memories">
+<div class="wrap">
+  <div class="tiny">📸 little pieces of us</div>
+  <h2>A Collection<br>Our Memories</h2>
+  <div class="polaroid" id="photoCard">
+    <img src="our-photo.jpg" alt="our memory">
+    <div class="caption">i miss u so much🩷</div>
+  </div>
+  <p class="tiny">tap the polaroid to see it closer ♡</p>
+  <div class="timeline">
+    <div class="memory"><div class="ico">✨</div><div><b>First Time We Meet</b><br>First Year of High School</div></div>
+    <div class="memory"><div class="ico">💬</div><div><b>Our First Conversation</b><br>I had a crush on you first—you drove me crazy😖</div></div>
+    <div class="memory"><div class="ico">🫂</div><div><b>How Far Have We Come?</b><br>Tangerang - Bali | 1.192km</div></div>
+  </div>
+</div>
+</section>
+
+<section id="playlist">
+<div class="wrap">
+  <div class="tiny">🎧 songs that remember us</div>
+  <h2>Special Playlist</h2>
+  <p>Rocketeer is the first song waiting for you here ♡</p>
+  <div class="spotify-card">
+    <iframe src="https://open.spotify.com/embed/track/45sDIKapDyxPl307QpEAwl?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+  <div class="spotify-card">
+    <iframe src="https://open.spotify.com/embed/track/1RkBQuKgLzfvnNGhei8GRV?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+  <div class="spotify-card">
+    <iframe src="https://open.spotify.com/embed/track/5JMtoSBDuaL5eD0HlRRpE3?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+  <p class="spotify-note">Music is embedded from Spotify. Spotify controls handle play/pause and seeking; automatic playback can be restricted by the browser/Spotify.</p>
+</div>
+</section>
+
+<section id="grateful">
+<div class="wrap">
+  <div class="tiny">🫙 tiny reasons, big feelings</div>
+  <h2>Reasons I’m Grateful For You</h2>
+  <p>tap the jar ♡</p>
+  <div class="jarwrap" id="jarWrap">
+    <div class="jar" id="jar">
+      <div class="lid"></div>
+      <div class="notes">
+        <span class="note" style="--r:-8deg">💌</span><span class="note" style="--r:6deg">💗</span><span class="note" style="--r:-4deg">💌</span><span class="note" style="--r:9deg">💗</span>
+        <span class="note" style="--r:-12deg">💌</span><span class="note" style="--r:4deg">💗</span><span class="note" style="--r:-7deg">💌</span>
+      </div>
+    </div>
+  </div>
+  <div class="note-pop" id="notePop">dipeluk kamu membuat hari yang terasa sangat berat menjadi sanga ringan dan menyenangkan💕</div>
+  <p class="tiny">☝️ pencet toplesnya, ada satu surat kecil buat kamu</p>
+</div>
+</section>
+
+<section class="last" id="last">
+<div class="bg-hearts"><span>🤍</span><span>❤️</span><span>♡</span><span>❤️‍🩹</span><span>🤍</span><span>❤️</span></div>
+<div class="wrap">
+  <div class="bears"><div class="bear brown"><div class="face"><i class="cheek l"></i><i class="cheek r"></i><span class="eye"></span><span class="eye"></span><span class="mouth">⌣</span></div></div><div class="bear pink"><div class="face"><i class="cheek l"></i><i class="cheek r"></i><span class="eye"></span><span class="eye"></span><span class="mouth">⌣</span></div><div class="heart">♥</div></div></div>
+  <h2>May Your Life Always be Filled with Happiness❤️‍🩹</h2>
+  <div class="card">
+    <p>Kita sudah sejauh ini, sudah 3 tahun sejak kita bersama, lihat lagi padaku nanti ya? aku masih akan menunggu mu disini</p>
+    <p>aku kangen kamu, aku kangen dirimu yang ada di sisiku🫂</p>
+    <p>Waktu terbaik akan menyatukan kita lagi secepatnya, semoga kamu selalu bahagia dalam langkahmu, ingat senyumku di depan mu jika kamu merindukan diriku😀 aku akan selalu berdoa untuk mu🤍</p>
+    <p style="margin-top:25px;font-family:'Baloo 2';font-size:22px">— With All My Love and Prayers🩷 —</p>
+  </div>
+  <p class="tiny" style="margin-top:35px">made with a little love, a lot of memories, and red hearts ♡</p>
+</div>
+</section>
+
+<div class="modal" id="modal"><span class="close" id="close">×</span><img src="our-photo.jpg" alt="our memory closer"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const PIN="2923";
+let entered="";
+const dots=[...document.querySelectorAll(".dot")], err=document.getElementById("err");
+document.querySelectorAll(".key").forEach(k=>k.addEventListener("click",()=>{
+  const v=k.textContent.trim();
+  if(v==="⌫"){entered=entered.slice(0,-1)}
+  else if(/^\d$/.test(v) && entered.length<4){entered+=v}
+  dots.forEach((d,i)=>d.classList.toggle("on",i<entered.length));
+  err.textContent="";
+  if(entered.length===4){
+    if(entered===PIN){
+      document.getElementById("home").scrollIntoView({behavior:"smooth"});
+      showToast("welcome to our little memory ♡");
+      entered="";
+    }else{
+      err.textContent="wrong PIN ☹️";
+      entered="";
+      dots.forEach(d=>d.classList.remove("on"));
+    }
+  }
+}));
+
+const gift=document.getElementById("gift"), giftBtn=document.getElementById("giftBtn"), reveal=document.getElementById("giftReveal");
+function openGift(){gift.classList.add("open");reveal.classList.add("show");giftBtn.style.display="none";setTimeout(()=>document.getElementById("bouquet").scrollIntoView({behavior:"smooth"}),1800)}
+gift.addEventListener("click",openGift);giftBtn.addEventListener("click",openGift);
+
+const flowers=["🌷","🌸","🌹","🌺","🌼","🌻","🌷","🌸","🌹","💐","🌺","🌷","🌸","🌹"];
+const flowerWords=["you made ordinary days feel special ♡","thank you for every laugh","i still remember your smile","thank you for staying as long as you did","you will always be a sweet memory","i hope Bali treats you kindly","some memories never stop feeling warm","thank you for the little things","i miss our silly moments","you were once my safest place","i hope you're always happy","one tiny flower for one big memory","thank you for being you","i'll keep this memory gently"];
+const flowerBox=document.getElementById("flowers"), bloom=document.getElementById("bloom");
+flowers.forEach((f,i)=>{const b=document.createElement("button");b.className="flower";b.textContent=f;b.setAttribute("aria-label","flower");b.onclick=()=>{bloom.textContent=flowerWords[i];b.style.transform="scale(1.35) rotate(8deg)";setTimeout(()=>b.style.transform="",300)};flowerBox.appendChild(b)});
+
+const photoCard=document.getElementById("photoCard"),modal=document.getElementById("modal"),close=document.getElementById("close");
+photoCard.onclick=()=>modal.classList.add("show");close.onclick=()=>modal.classList.remove("show");modal.onclick=e=>{if(e.target===modal)modal.classList.remove("show")};
+
+const jar=document.getElementById("jar"),notePop=document.getElementById("notePop");
+document.getElementById("jarWrap").onclick=()=>{jar.classList.remove("shake");void jar.offsetWidth;jar.classList.add("shake");notePop.classList.add("show");showToast("a little note just came out 💌")};
+
+function showToast(t){const x=document.getElementById("toast");x.textContent=t;x.classList.add("show");setTimeout(()=>x.classList.remove("show"),2200)}
+</script>
+</body>
+</html>
